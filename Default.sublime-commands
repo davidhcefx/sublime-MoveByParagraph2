@@ -1,0 +1,22 @@
+[
+    {
+        "caption": "Jump to previous paragraph",
+        "command": "move_by_paragraph",
+        "args": {"forward": false}
+    },
+    {
+        "caption": "Jump to next paragraph",
+        "command": "move_by_paragraph",
+        "args": {"forward": true}
+    },
+    {
+        "caption": "Selection: Expand to previous paragraph",
+        "command": "move_by_paragraph",
+        "args": {"forward": false, "extend": true}
+    },
+    {
+        "caption": "Selection: Expand to next paragraph",
+        "command": "move_by_paragraph",
+        "args": {"forward": true, "extend": true}
+    }
+]
